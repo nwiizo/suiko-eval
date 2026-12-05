@@ -3906,3 +3906,759 @@ path = "labeled/short_subject_comma/fire-006.md"
 category = "short_subject_comma"
 expect = "fire"
 note = "「の」でつないだ短い主語＋「が」＋読点（合成・2026-11-15、fire-001の期待の誤りを直した後に追加。規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-fire-001"
+path = "labeled/bare_verb_chain/fire-001.md"
+category = "bare_verb_chain"
+expect = "fire"
+note = "3つの動詞の終止形を読点で並べて止める（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-fire-002"
+path = "labeled/bare_verb_chain/fire-002.md"
+category = "bare_verb_chain"
+expect = "fire"
+note = "主語も目的語もない3つの動詞（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-fire-003"
+path = "labeled/bare_verb_chain/fire-003.md"
+category = "bare_verb_chain"
+expect = "fire"
+note = "複合動詞を含む3つの動詞（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-fire-004"
+path = "labeled/bare_verb_chain/fire-004.md"
+category = "bare_verb_chain"
+expect = "fire"
+note = "4つの動詞（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-fire-005"
+path = "labeled/bare_verb_chain/fire-005.md"
+category = "bare_verb_chain"
+expect = "fire"
+note = "「か」で選ぶ動詞を並べて止める（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-silent-001"
+path = "labeled/bare_verb_chain/silent-001.md"
+category = "bare_verb_chain"
+expect = "silent"
+note = "主語（彼らは）がある（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-silent-002"
+path = "labeled/bare_verb_chain/silent-002.md"
+category = "bare_verb_chain"
+expect = "silent"
+note = "目的語（資料を）がある（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-silent-003"
+path = "labeled/bare_verb_chain/silent-003.md"
+category = "bare_verb_chain"
+expect = "silent"
+note = "動詞が2つだけ（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-silent-004"
+path = "labeled/bare_verb_chain/silent-004.md"
+category = "bare_verb_chain"
+expect = "silent"
+note = "敬体（ます）の並び（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-silent-005"
+path = "labeled/bare_verb_chain/silent-005.md"
+category = "bare_verb_chain"
+expect = "silent"
+note = "形容詞の連用形（軽く・薄く・強く）の並び（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-silent-006"
+path = "labeled/bare_verb_chain/silent-006.md"
+category = "bare_verb_chain"
+expect = "silent"
+note = "数（一つ・二つ・三つ）の並び（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-silent-007"
+path = "labeled/bare_verb_chain/silent-007.md"
+category = "bare_verb_chain"
+expect = "silent"
+note = "感嘆符で止める（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-silent-008"
+path = "labeled/bare_verb_chain/silent-008.md"
+category = "bare_verb_chain"
+expect = "silent"
+note = "鉤括弧の引用（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-silent-009"
+path = "labeled/bare_verb_chain/silent-009.md"
+category = "bare_verb_chain"
+expect = "silent"
+note = "30字を超える文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-silent-010"
+path = "labeled/bare_verb_chain/silent-010.md"
+category = "bare_verb_chain"
+expect = "silent"
+note = "主語（作業員が）がある（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "bare-verb-chain-silent-011"
+path = "labeled/bare_verb_chain/silent-011.md"
+category = "bare_verb_chain"
+expect = "silent"
+note = "行頭の引用記号（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "copy-comma-noun-fire-001"
+path = "labeled/copy_comma_noun/fire-001.md"
+category = "copy_comma_noun"
+expect = "fire"
+note = "否定の連体形＋読点＋名詞（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "copy-comma-noun-fire-002"
+path = "labeled/copy_comma_noun/fire-002.md"
+category = "copy_comma_noun"
+expect = "fire"
+note = "「誰も知らない」＋読点＋名詞（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "copy-comma-noun-fire-003"
+path = "labeled/copy_comma_noun/fire-003.md"
+category = "copy_comma_noun"
+expect = "fire"
+note = "過去の連体形＋読点＋名詞（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "copy-comma-noun-fire-004"
+path = "labeled/copy_comma_noun/fire-004.md"
+category = "copy_comma_noun"
+expect = "fire"
+note = "「の」＋読点＋「い」で終わる名詞（味わい）（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "copy-comma-noun-fire-005"
+path = "labeled/copy_comma_noun/fire-005.md"
+category = "copy_comma_noun"
+expect = "fire"
+note = "連体詞（小さな）＋読点＋名詞（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "copy-comma-noun-silent-001"
+path = "labeled/copy_comma_noun/silent-001.md"
+category = "copy_comma_noun"
+expect = "silent"
+note = "「と」で終わる前置き＋名詞（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "copy-comma-noun-silent-002"
+path = "labeled/copy_comma_noun/silent-002.md"
+category = "copy_comma_noun"
+expect = "silent"
+note = "形容詞（寒い）で止める（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "copy-comma-noun-silent-003"
+path = "labeled/copy_comma_noun/silent-003.md"
+category = "copy_comma_noun"
+expect = "silent"
+note = "動詞の述語がある普通の文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "copy-comma-noun-silent-004"
+path = "labeled/copy_comma_noun/silent-004.md"
+category = "copy_comma_noun"
+expect = "silent"
+note = "19字を超える文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "copy-comma-noun-silent-005"
+path = "labeled/copy_comma_noun/silent-005.md"
+category = "copy_comma_noun"
+expect = "silent"
+note = "後ろが接続詞と述語（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "copy-comma-noun-silent-006"
+path = "labeled/copy_comma_noun/silent-006.md"
+category = "copy_comma_noun"
+expect = "silent"
+note = "話題の「は」＋読点＋名詞（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "copy-comma-noun-silent-007"
+path = "labeled/copy_comma_noun/silent-007.md"
+category = "copy_comma_noun"
+expect = "silent"
+note = "修飾語に「は」の主語がある（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "copy-comma-noun-silent-008"
+path = "labeled/copy_comma_noun/silent-008.md"
+category = "copy_comma_noun"
+expect = "silent"
+note = "鉤括弧の引用（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "copy-comma-noun-silent-009"
+path = "labeled/copy_comma_noun/silent-009.md"
+category = "copy_comma_noun"
+expect = "silent"
+note = "倒置（終わった、何もかも）（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "copy-comma-noun-silent-010"
+path = "labeled/copy_comma_noun/silent-010.md"
+category = "copy_comma_noun"
+expect = "silent"
+note = "修飾語に「で」、名詞に「の」がある（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-fire-001"
+path = "labeled/dash_insertion/fire-001.md"
+category = "dash_insertion"
+expect = "fire"
+note = "全角ダッシュ2つで補足を挟む（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-fire-002"
+path = "labeled/dash_insertion/fire-002.md"
+category = "dash_insertion"
+expect = "fire"
+note = "エムダッシュ1つずつで挿入句を挟む（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-fire-003"
+path = "labeled/dash_insertion/fire-003.md"
+category = "dash_insertion"
+expect = "fire"
+note = "罫線のダッシュで言い換えを挟む（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-fire-004"
+path = "labeled/dash_insertion/fire-004.md"
+category = "dash_insertion"
+expect = "fire"
+note = "短い補足を挟む（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-fire-005"
+path = "labeled/dash_insertion/fire-005.md"
+category = "dash_insertion"
+expect = "fire"
+note = "名詞の言い換えを挟む（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-silent-001"
+path = "labeled/dash_insertion/silent-001.md"
+category = "dash_insertion"
+expect = "silent"
+note = "区切り線だけの行（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-silent-002"
+path = "labeled/dash_insertion/silent-002.md"
+category = "dash_insertion"
+expect = "silent"
+note = "出典の行（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-silent-003"
+path = "labeled/dash_insertion/silent-003.md"
+category = "dash_insertion"
+expect = "silent"
+note = "木構造の図（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-silent-004"
+path = "labeled/dash_insertion/silent-004.md"
+category = "dash_insertion"
+expect = "silent"
+note = "見出し（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-silent-005"
+path = "labeled/dash_insertion/silent-005.md"
+category = "dash_insertion"
+expect = "silent"
+note = "引用（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-silent-006"
+path = "labeled/dash_insertion/silent-006.md"
+category = "dash_insertion"
+expect = "silent"
+note = "表（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-silent-007"
+path = "labeled/dash_insertion/silent-007.md"
+category = "dash_insertion"
+expect = "silent"
+note = "ダッシュが1つだけ（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-silent-008"
+path = "labeled/dash_insertion/silent-008.md"
+category = "dash_insertion"
+expect = "silent"
+note = "範囲のダッシュ1つ（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-silent-009"
+path = "labeled/dash_insertion/silent-009.md"
+category = "dash_insertion"
+expect = "silent"
+note = "区間を示すダッシュが2つ（東京―大阪、大阪―福岡）（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-silent-010"
+path = "labeled/dash_insertion/silent-010.md"
+category = "dash_insertion"
+expect = "silent"
+note = "挟んだ補足が40字を超える（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-insertion-silent-011"
+path = "labeled/dash_insertion/silent-011.md"
+category = "dash_insertion"
+expect = "silent"
+note = "段落の間の区切り線（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-fire-001"
+path = "labeled/dash_list_ending/fire-001.md"
+category = "dash_list_ending"
+expect = "fire"
+note = "3つの名詞＋ダッシュ＋句点（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-fire-002"
+path = "labeled/dash_list_ending/fire-002.md"
+category = "dash_list_ending"
+expect = "fire"
+note = "3つの名詞＋全角ダッシュ（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-fire-003"
+path = "labeled/dash_list_ending/fire-003.md"
+category = "dash_list_ending"
+expect = "fire"
+note = "修飾付きの名詞句3つ＋エムダッシュ（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-fire-004"
+path = "labeled/dash_list_ending/fire-004.md"
+category = "dash_list_ending"
+expect = "fire"
+note = "前の文の後の名詞の並び（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-fire-005"
+path = "labeled/dash_list_ending/fire-005.md"
+category = "dash_list_ending"
+expect = "fire"
+note = "4つの並び、句点なしで行末（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-silent-001"
+path = "labeled/dash_list_ending/silent-001.md"
+category = "dash_list_ending"
+expect = "silent"
+note = "ダッシュがない（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-silent-002"
+path = "labeled/dash_list_ending/silent-002.md"
+category = "dash_list_ending"
+expect = "silent"
+note = "並びが2つだけ（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-silent-003"
+path = "labeled/dash_list_ending/silent-003.md"
+category = "dash_list_ending"
+expect = "silent"
+note = "ダッシュの後に述語が続く（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-silent-004"
+path = "labeled/dash_list_ending/silent-004.md"
+category = "dash_list_ending"
+expect = "silent"
+note = "見出し（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-silent-005"
+path = "labeled/dash_list_ending/silent-005.md"
+category = "dash_list_ending"
+expect = "silent"
+note = "引用（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-silent-006"
+path = "labeled/dash_list_ending/silent-006.md"
+category = "dash_list_ending"
+expect = "silent"
+note = "項目が12字を超える（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-silent-007"
+path = "labeled/dash_list_ending/silent-007.md"
+category = "dash_list_ending"
+expect = "silent"
+note = "ダッシュの後に「この三つだ」（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-silent-008"
+path = "labeled/dash_list_ending/silent-008.md"
+category = "dash_list_ending"
+expect = "silent"
+note = "表（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-silent-009"
+path = "labeled/dash_list_ending/silent-009.md"
+category = "dash_list_ending"
+expect = "silent"
+note = "区切り線だけの行（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-silent-010"
+path = "labeled/dash_list_ending/silent-010.md"
+category = "dash_list_ending"
+expect = "silent"
+note = "木構造の図（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "dash-list-ending-silent-011"
+path = "labeled/dash_list_ending/silent-011.md"
+category = "dash_list_ending"
+expect = "silent"
+note = "「と」でつないだ並び（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "trailing-colon-fire-001"
+path = "labeled/trailing_colon/fire-001.md"
+category = "trailing_colon"
+expect = "fire"
+note = "行末の全角コロンの後に段落の文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "trailing-colon-fire-002"
+path = "labeled/trailing_colon/fire-002.md"
+category = "trailing_colon"
+expect = "fire"
+note = "行末の半角コロンの後に段落の文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "trailing-colon-fire-003"
+path = "labeled/trailing_colon/fire-003.md"
+category = "trailing_colon"
+expect = "fire"
+note = "空行なしで次の行に文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "trailing-colon-fire-004"
+path = "labeled/trailing_colon/fire-004.md"
+category = "trailing_colon"
+expect = "fire"
+note = "ラベル（注意点：）の後に段落の文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "trailing-colon-fire-005"
+path = "labeled/trailing_colon/fire-005.md"
+category = "trailing_colon"
+expect = "fire"
+note = "名詞句＋コロンの後に段落の文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "trailing-colon-silent-001"
+path = "labeled/trailing_colon/silent-001.md"
+category = "trailing_colon"
+expect = "silent"
+note = "箇条書きへの導入（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "trailing-colon-silent-002"
+path = "labeled/trailing_colon/silent-002.md"
+category = "trailing_colon"
+expect = "silent"
+note = "コードブロックへの導入（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "trailing-colon-silent-003"
+path = "labeled/trailing_colon/silent-003.md"
+category = "trailing_colon"
+expect = "silent"
+note = "表への導入（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "trailing-colon-silent-004"
+path = "labeled/trailing_colon/silent-004.md"
+category = "trailing_colon"
+expect = "silent"
+note = "引用への導入（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "trailing-colon-silent-005"
+path = "labeled/trailing_colon/silent-005.md"
+category = "trailing_colon"
+expect = "silent"
+note = "見出し（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "trailing-colon-silent-006"
+path = "labeled/trailing_colon/silent-006.md"
+category = "trailing_colon"
+expect = "silent"
+note = "箇条書きの項目（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "trailing-colon-silent-007"
+path = "labeled/trailing_colon/silent-007.md"
+category = "trailing_colon"
+expect = "silent"
+note = "文書の最後の行（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "trailing-colon-silent-008"
+path = "labeled/trailing_colon/silent-008.md"
+category = "trailing_colon"
+expect = "silent"
+note = "行の途中のコロン（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "trailing-colon-silent-009"
+path = "labeled/trailing_colon/silent-009.md"
+category = "trailing_colon"
+expect = "silent"
+note = "番号付きリストへの導入（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "trailing-colon-silent-010"
+path = "labeled/trailing_colon/silent-010.md"
+category = "trailing_colon"
+expect = "silent"
+note = "インデントしたコードへの導入（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "negation-repetition-fire-001"
+path = "labeled/negation_repetition/fire-001.md"
+category = "negation_repetition"
+expect = "fire"
+note = "敬体の打ち消し4文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "negation-repetition-fire-002"
+path = "labeled/negation_repetition/fire-002.md"
+category = "negation_repetition"
+expect = "fire"
+note = "常体の打ち消し4文（じゃない・わけではないを含む）（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "negation-repetition-fire-003"
+path = "labeled/negation_repetition/fire-003.md"
+category = "negation_repetition"
+expect = "fire"
+note = "「ではないのです」4文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "negation-repetition-fire-004"
+path = "labeled/negation_repetition/fire-004.md"
+category = "negation_repetition"
+expect = "fire"
+note = "肯定の文を挟んだ打ち消し4文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "negation-repetition-fire-005"
+path = "labeled/negation_repetition/fire-005.md"
+category = "negation_repetition"
+expect = "fire"
+note = "段落をまたぐ打ち消し4文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "negation-repetition-silent-001"
+path = "labeled/negation_repetition/silent-001.md"
+category = "negation_repetition"
+expect = "silent"
+note = "打ち消し3文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "negation-repetition-silent-002"
+path = "labeled/negation_repetition/silent-002.md"
+category = "negation_repetition"
+expect = "silent"
+note = "「ではないか」の問い4文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "negation-repetition-silent-003"
+path = "labeled/negation_repetition/silent-003.md"
+category = "negation_repetition"
+expect = "silent"
+note = "文中の打ち消し（ではないが・ではない場合）（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "negation-repetition-silent-004"
+path = "labeled/negation_repetition/silent-004.md"
+category = "negation_repetition"
+expect = "silent"
+note = "「ない」「いない」の存在の打ち消し（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "negation-repetition-silent-005"
+path = "labeled/negation_repetition/silent-005.md"
+category = "negation_repetition"
+expect = "silent"
+note = "過去の打ち消し（ではなかった）（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "negation-repetition-silent-006"
+path = "labeled/negation_repetition/silent-006.md"
+category = "negation_repetition"
+expect = "silent"
+note = "「ではないでしょうか」4文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "negation-repetition-silent-007"
+path = "labeled/negation_repetition/silent-007.md"
+category = "negation_repetition"
+expect = "silent"
+note = "「AではなくB」4文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "negation-repetition-silent-008"
+path = "labeled/negation_repetition/silent-008.md"
+category = "negation_repetition"
+expect = "silent"
+note = "「じゃないか」4文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "negation-repetition-silent-009"
+path = "labeled/negation_repetition/silent-009.md"
+category = "negation_repetition"
+expect = "silent"
+note = "「とは限らない」4文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "negation-repetition-silent-010"
+path = "labeled/negation_repetition/silent-010.md"
+category = "negation_repetition"
+expect = "silent"
+note = "推量（ではないでしょう）4文（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "stock-expression-fire-001"
+path = "labeled/stock_expression/fire-001.md"
+category = "stock_expression"
+expect = "fire"
+note = "「多岐にわたります」（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "stock-expression-fire-002"
+path = "labeled/stock_expression/fire-002.md"
+category = "stock_expression"
+expect = "fire"
+note = "「多岐に渡る」（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "stock-expression-fire-003"
+path = "labeled/stock_expression/fire-003.md"
+category = "stock_expression"
+expect = "fire"
+note = "「多岐にわたった」（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "stock-expression-fire-004"
+path = "labeled/stock_expression/fire-004.md"
+category = "stock_expression"
+expect = "fire"
+note = "「が求められている」（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "stock-expression-fire-005"
+path = "labeled/stock_expression/fire-005.md"
+category = "stock_expression"
+expect = "fire"
+note = "「が求められており」（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "stock-expression-silent-001"
+path = "labeled/stock_expression/silent-001.md"
+category = "stock_expression"
+expect = "silent"
+note = "「が求める」（能動）（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "stock-expression-silent-002"
+path = "labeled/stock_expression/silent-002.md"
+category = "stock_expression"
+expect = "silent"
+note = "「を求められた」（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "stock-expression-silent-003"
+path = "labeled/stock_expression/silent-003.md"
+category = "stock_expression"
+expect = "silent"
+note = "連体の「求められる」（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "stock-expression-silent-004"
+path = "labeled/stock_expression/silent-004.md"
+category = "stock_expression"
+expect = "silent"
+note = "「多岐亡羊」（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "stock-expression-silent-005"
+path = "labeled/stock_expression/silent-005.md"
+category = "stock_expression"
+expect = "silent"
+note = "「が求められる場合」（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "stock-expression-silent-006"
+path = "labeled/stock_expression/silent-006.md"
+category = "stock_expression"
+expect = "silent"
+note = "「が求められたので」（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "stock-expression-silent-007"
+path = "labeled/stock_expression/silent-007.md"
+category = "stock_expression"
+expect = "silent"
+note = "言い換え（多方面に及ぶ）（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "stock-expression-silent-008"
+path = "labeled/stock_expression/silent-008.md"
+category = "stock_expression"
+expect = "silent"
+note = "「にわたる」（多岐なし）（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "stock-expression-silent-009"
+path = "labeled/stock_expression/silent-009.md"
+category = "stock_expression"
+expect = "silent"
+note = "時間の「にわたった」（合成・2026-12-05、規則の調整に未使用）"
+
+[[sample]]
+id = "stock-expression-silent-010"
+path = "labeled/stock_expression/silent-010.md"
+category = "stock_expression"
+expect = "silent"
+note = "「が求めていた」（能動）（合成・2026-12-05、規則の調整に未使用）"
