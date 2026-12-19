@@ -10,7 +10,7 @@ publish = false
 [dependencies]
 clap = { version = "4.5", features = ["derive"] }
 encoding_rs = "0.8"
-jiff = { version = "0.2", default-features = false, features = ["std"] }
+jiff = { version = "1.0", default-features = false, features = ["std"] }
 pdf-extract = "0.12"
 regex = "1"
 serde = { version = "1", features = ["derive"] }
