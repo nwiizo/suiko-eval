@@ -7,15 +7,15 @@
 suikoの作業ツリーを隣に置いてビルドする（`Cargo.toml`の`suiko = { path = "../suiko" }`）。未リリースの規則もそのまま評価できる。
 
 ```sh
-cargo +1.97 run --locked -- quality eval/corpus.toml --external   # 規則ごとの品質表と扱いの判定
-cargo +1.97 run --locked -- report eval/corpus.toml --external --experimental
-cargo +1.97 run --locked -- labeled eval/corpus.toml
-cargo +1.97 run --locked -- report eval/yomiyasu-2026-11-06/raw.toml --experimental  # 外部の評価集合（本文は upstream/ へ取得。手順は同じフォルダの README）
+cargo +1.100.1 run --locked -- quality eval/corpus.toml --external   # 規則ごとの品質表と扱いの判定
+cargo +1.100.1 run --locked -- report eval/corpus.toml --external --experimental
+cargo +1.100.1 run --locked -- labeled eval/corpus.toml
+cargo +1.100.1 run --locked -- report eval/yomiyasu-2026-11-06/raw.toml --experimental  # 外部の評価集合（本文は upstream/ へ取得。手順は同じフォルダの README）
 # natural-japanese（coji/natural-japanese）との比較は eval/natural-japanese-2026-11-13/README.md
-cargo +1.97 run --locked -- spans eval/slop-2026-11-06/annotations.toml --experimental --ignore short_topic_comma,short_object_comma,short_subject_comma
-cargo +1.97 run --locked -- spans eval/slop-2026-11-06/annotations.toml --linter yomiyasu --linter-cache eval/slop-2026-11-06/linters/yomiyasu-3.0.0
-cargo +1.97 run --locked -- coverage eval/corpus.toml --human --external --linter yomiyasu --linter-cache "$TMPDIR/yomiyasu-human" --linter-script <yomiyasu>/scripts/yomiyasu_lint.py
-cargo +1.97 run --locked -- fetch eval/sources.toml                # 著作権のある外部文書を取得し、lockと照合する
+cargo +1.100.1 run --locked -- spans eval/slop-2026-11-06/annotations.toml --experimental --ignore short_topic_comma,short_object_comma,short_subject_comma
+cargo +1.100.1 run --locked -- spans eval/slop-2026-11-06/annotations.toml --linter yomiyasu --linter-cache eval/slop-2026-11-06/linters/yomiyasu-3.0.0
+cargo +1.100.1 run --locked -- coverage eval/corpus.toml --human --external --linter yomiyasu --linter-cache "$TMPDIR/yomiyasu-human" --linter-script <yomiyasu>/scripts/yomiyasu_lint.py
+cargo +1.100.1 run --locked -- fetch eval/sources.toml                # 著作権のある外部文書を取得し、lockと照合する
 ```
 
 | コマンド | 内容 |
@@ -35,7 +35,7 @@ cargo +1.97 run --locked -- fetch eval/sources.toml                # 著作権�
 ## 確認
 
 ```sh
-cargo +1.97 fmt --check
-cargo +1.97 clippy --locked --all-targets -- -D warnings
-cargo +1.97 test --locked
+cargo +1.100.1 fmt --check
+cargo +1.100.1 clippy --locked --all-targets -- -D warnings
+cargo +1.100.1 test --locked
 ```

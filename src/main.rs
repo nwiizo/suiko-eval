@@ -8,6 +8,8 @@ use suiko_eval::{self as evaluation, SplitFilter, SweepRule};
 #[command(
     name = "suiko-eval",
     version,
+    propagate_version = true,
+    after_long_help = "調整前の基準を取る\n  suiko-eval report eval/corpus.toml --split dev\n\n閾値の調整中は dev に絞ります。holdout は閾値を決めた後の評価に残してください。",
     about = "Suikoの検出器を再現可能な評価集合で校正する"
 )]
 struct Cli {
