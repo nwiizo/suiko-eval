@@ -343,7 +343,14 @@ fn labeled_reports_detection_and_fpr_per_category() {
         .assert()
         .success()
         // 2026-11-15: 規則の族（suiko docs/rule-families.md）で新設・拡張した8規則の標本85件を足した。
-        .stdout(predicate::str::contains("samples: total=513 categories=44"))
+        // 2026-12-05: yomiyasu・natural-japaneseから取り込んだ評価中の7規則の標本108件を足した。
+        .stdout(predicate::str::contains("samples: total=621 categories=51"))
+        .stdout(predicate::str::contains(
+            "category=dash_list_ending\tfire=5/5 detection=1.000 ci95=0.566-1.000\tsilent_fired=0/11",
+        ))
+        .stdout(predicate::str::contains(
+            "category=stock_expression\tfire=5/5 detection=1.000 ci95=0.566-1.000\tsilent_fired=0/10",
+        ))
         .stdout(predicate::str::contains("ci=wilson95 low_n<5"))
         .stdout(predicate::str::contains("corpus: sha256="))
         .stdout(predicate::str::contains(
@@ -397,11 +404,15 @@ fn labeled_reports_detection_and_fpr_per_category() {
             "category=calque_phrase\tfire=6/6 detection=1.000 ci95=0.610-1.000\tsilent_fired=0/6",
         ))
         // 2026-11-15の標本で外れた1件（航海の語のない実物の羅針盤を述語にした文）を加える。
-        .stdout(predicate::str::contains("mismatches: 4"))
+        // 2026-12-05の標本で外れた3件（形容詞の連用形の並び、倒置、区間のダッシュ）を加える。
+        .stdout(predicate::str::contains("mismatches: 7"))
         .stdout(predicate::str::contains("mismatch id=thin-evaluation-fire-004"))
         .stdout(predicate::str::contains("mismatch id=compressed-relation-fire-001"))
         .stdout(predicate::str::contains("mismatch id=low-ttr-silent-002"))
-        .stdout(predicate::str::contains("mismatch id=abstract-metaphor-silent-104"));
+        .stdout(predicate::str::contains("mismatch id=abstract-metaphor-silent-104"))
+        .stdout(predicate::str::contains("mismatch id=bare-verb-chain-silent-005"))
+        .stdout(predicate::str::contains("mismatch id=copy-comma-noun-silent-009"))
+        .stdout(predicate::str::contains("mismatch id=dash-insertion-silent-009"));
 }
 
 #[test]

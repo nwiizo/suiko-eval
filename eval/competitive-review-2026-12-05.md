@@ -57,6 +57,6 @@ cargo +1.97 run --release -- report eval/corpus.toml --external --experimental
 
 ## 扱い
 
-新しいlintの規則は、どれも評価中（確度low）にした。ライブラリの`lint::analyze(.., false)`では出ないので、`quality`・`labeled`・`spans`の既定の値は変わらない。CLIは評価中の規則も既定で表示する（v0.4.3から）。既定の確度へ上げるか外すかは、正例と反例のラベル付き標本を足してから決める（suikoのTODO）。
+新しいlintの規則は、どれも評価中（確度low）にした。ライブラリの`lint::analyze(.., false)`では出ないので、`quality`・`labeled`・`spans`の既定の値は変わらない。CLIは評価中の規則も既定で表示する（v0.4.3から）。既定の確度へ上げるか外すかは、正例と反例のラベル付き標本を足してから決める（suikoのTODO）。標本108件を足した結果は[calibration.md](calibration.md)の「取り込んだ評価中の7規則の標本」にある。
 
 入れていないもの: 文書の種類ごとの規則（`slide_comma`、`--doc-type`）は、suikoの`--genre`に対応する種類がないため。diffの保証・再発防止の誓いの相手と中身の比べ（3.2.1〜3.4.1）と、条件の句にある語が文書から消えた候補（`condition`）は未実装。埋め込みモデル（natural-japaneseの`semantic.py`）とLLMの採点は、これまでどおり取り込まない。
