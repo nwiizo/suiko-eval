@@ -4,7 +4,20 @@
 
 ## 使い方
 
-suikoの作業ツリーを隣に置いてビルドする（`Cargo.toml`の`suiko = { path = "../suiko" }`）。未リリースの規則もそのまま評価できる。
+このリポジトリだけでビルドできる。通常は `Cargo.lock` に記録した crates.io の suiko を使う。Renovate も同じ依存関係で更新を試せる。
+
+未リリースの規則を試すときは、隣にある suiko の作業ツリーを Cargo の `patch` で選ぶ。
+次の例は suiko-eval のルートで実行する。ローカルの suiko のバージョンが `Cargo.toml` の指定を満たすことを確かめる。
+
+```sh
+cargo --config 'patch.crates-io.suiko.path="../suiko"' tree -p suiko --depth 0
+cargo --config 'patch.crates-io.suiko.path="../suiko"' run -- labeled eval/corpus.toml
+```
+
+最初のコマンドの出力に、評価したい作業ツリーのパスが含まれることを確認する。
+ローカルでの比較はロックファイルが変わるので、比較用の作業ツリーで行い、その変更はコミットしない。
+
+### 公開済みの suiko を使う例
 
 ```sh
 cargo +1.100.1 run --locked -- quality eval/corpus.toml --external   # 規則ごとの品質表と扱いの判定

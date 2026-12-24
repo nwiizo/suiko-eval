@@ -45,12 +45,12 @@ The command rejects unknown fields, unknown categories, duplicate IDs, and
 hash mismatches. Category fire rates are calibration proxies for comparing
 thresholds; they are not probabilities that a document was written by AI.
 
-Morphological analysis uses sudachi.rs with the SudachiDict version pinned in
-`build.rs`. Changing the dictionary or tokenizer version can change these
-measurements; rerun `report`, `labeled`, and the sweeps after any change.
-Suiko v0.3.11 uses sudachi.rs v0.7.0 and SudachiDict 20260723.1 core in V1
-format, extracted from the official wheel without running Python. The
-2026-09-30 migration and the new revision hints are recorded in
+Suiko pins SudachiDict in its own `build.rs`. The locked crates.io release
+(Suiko 0.5.0) uses suiko-sudachi 0.7.0 and SudachiDict 20260723.1 core V1.
+To evaluate a different dictionary or tokenizer, follow the
+[local checkout instructions](../README.md) and check the resolved path
+with `cargo tree`. Run `report`, `labeled`, and the sweeps below on each
+build with the same corpus. Record the versions and the comparison in
 [`calibration.md`](calibration.md).
 
 ## Corpus acquisition (`sources.toml`)

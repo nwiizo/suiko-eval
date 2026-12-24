@@ -16,8 +16,7 @@ regex = "1"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 sha2 = "0.11"
-# 評価は未リリースの規則も対象にするため、隣に置いた suiko の作業ツリーを使う。
-suiko = { path = "../suiko" }
+suiko = "0.5.0"
 thiserror = "2"
 toml = "1.1"
 ureq = "3"

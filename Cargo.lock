@@ -1242,6 +1242,8 @@ checksum = "13c2bddecc57b384dee18652358fb23172facb8a2c51ccc10d74c157bdea3292"
 [[package]]
 name = "suiko"
 version = "0.5.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3ac382a42d410a606aaf44661c5bd0e8fdfc2a22265e0f3e5d8adeab94221bad"
 dependencies = [
  "clap",
  "globset",
@@ -1284,6 +1286,8 @@ dependencies = [
 [[package]]
 name = "suiko-sudachi"
 version = "0.7.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4797bce65ca190ec1c353c85782f9c0224fc9148059b4d11e8bb86ddcfdecd39"
 dependencies = [
  "aho-corasick",
  "bitflags 2.13.2",
